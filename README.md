@@ -1,6 +1,6 @@
-# 📥 teleparse
-
 <div align="center">
+
+# 📥 teleparse
 
 **Telegram userbot media archival engine**
 
@@ -548,8 +548,8 @@ curl -fsSL https://github.com/4q4r/teleparse/releases/latest/download/teleparse_
   -o teleparse && chmod +x teleparse && ./teleparse -v
 ```
 
-Via `go install` (private repo — GOPRIVATE + SSH auth, no global git config
-changes):
+Via `go install` (the module is public; the GOPRIVATE rewrite below is
+optional and leaves global git config untouched):
 
 ```bash
 GOPRIVATE=github.com/4q4r/* \
